@@ -1,0 +1,13 @@
+# Données perso : jamais sur GitHub
+data/raw/
+*.csv
+!data/sample/*.csv
+
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# Power BI / divers
+*.pbix.bak
+.DS_Store
